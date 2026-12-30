@@ -1,0 +1,19 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "SpectralErgodicAverages.Statements.main_theorem_1_singular",
+    "SpectralErgodicAverages.Statements.main_theorem_2_bessel_orth",
+    "SpectralErgodicAverages.Statements.main_proposition_3_word_distance",
+    "SpectralErgodicAverages.Statements.main_lemma_4_word_transfer",
+    "SpectralErgodicAverages.Statements.main_proposition_5_word_transfer",
+    "SpectralErgodicAverages.Statements.main_lemma_6_path_coupling",
+    "SpectralErgodicAverages.Statements.main_theorem_7_relative_entropy"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "GaussianCocycles.lemma_2_gaussian_pairs",
+    "GaussianCocycles.theorem_1_gaussian",
+    "GaussianCocycles.theorem_1_product_affine_thm1",
+    "GaussianCocycles.theorem_1_product_affine_cor5",
+    "GaussianCocycles.theorem_1_product_affine_thm6",
+    "GaussianCocycles.theorem_1_product_affine_thm7",
+    "GaussianCocycles.theorem_1_product_affine_cor8",
+    "GaussianCocycles.theorem_1_product_torus_aut"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

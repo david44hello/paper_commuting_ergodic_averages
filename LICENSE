@@ -1,0 +1,11 @@
+Copyright (C) Dave Goel 2026--now. All rights reserved.
+
+This reservation covers Dave Goel's new Lean source files, scripts, and
+documentation in this repository. The manuscript retains its separate terms.
+
+Third-party adapted files under:
+- lean/section5_gaussian_cocycles/GaussianCocycles/Infra/
+- lean/section7_poisson_suspensions/StatLean/
+- lean/section7_poisson_suspensions/TwoCommuting/
+are by other authors and remain under their upstream Apache License 2.0 terms
+in licenses/. See NOTICE for authors, sources, and modifications.

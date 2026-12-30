@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "definition_names": [],
+  "theorem_names": [
+    "AbelianAffine.thm_1_movingpoly_jump_bound",
+    "AbelianAffine.thm_1_movingpoly_ae_converges",
+    "AbelianAffine.thm_3_fullabelian_of_Q",
+    "AbelianAffine.thm_3_fullabelian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

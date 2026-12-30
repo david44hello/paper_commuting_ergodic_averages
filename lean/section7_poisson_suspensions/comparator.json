@@ -1,0 +1,18 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "PoissonSuspensions.theorem_one",
+    "PoissonSuspensions.theorem_two",
+    "PoissonSuspensions.theorem_five",
+    "PoissonSuspensions.theorem_five_of_pointwiseTheorem",
+    "PoissonSuspensions.lemma_three",
+    "PoissonSuspensions.lemma_four"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

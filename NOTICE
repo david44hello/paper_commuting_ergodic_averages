@@ -1,0 +1,62 @@
+Commuting Multiple Ergodic Averages Converge Almost Everywhere for Compact Affine and Gaussian Cocycles over a Common Invertible Base and for Separate Distal Towers over Such Systems
+Version 1. Third-Party Notices and Attribution.
+
+Copyright (C) Dave Goel 2026--now. All rights reserved for new Lean work and documentation.
+
+All new Lean source files, verification scripts, and documentation authored by
+Dave Goel in this repository are governed by the root LICENSE file. The
+following third-party Lean files are adapted from upstream Apache License 2.0
+repositories and remain subject to the Apache License, Version 2.0 (full
+license texts included in licenses/):
+
+Section 5 (lean/section5_gaussian_cocycles/):
+1. lean/section5_gaussian_cocycles/GaussianCocycles/Infra/Birkhoff.lean
+   - Upstream repository: https://github.com/sascha2718/lean-fractal-geometry
+   - Upstream file & commit: BoxLike/Birkhoff.lean at commit
+     2f3f2589cf364811ba240b2195a583cd2228f870
+   - Copyright: Copyright 2026 Jayadev S. Athreya and Sascha Troscheit
+   - Upstream license: Apache License, Version 2.0 (licenses/Apache-2.0.txt)
+   - Modifications by Dave Goel (2026): Lean 4.37.1 / Mathlib v4.37.1
+     compatibility updates, `module` header, and focused Mathlib imports.
+
+2. lean/section5_gaussian_cocycles/GaussianCocycles/Infra/Spectral.lean and
+   lean/section5_gaussian_cocycles/GaussianCocycles/Infra/SpectralExists.lean
+   - Upstream repository: https://github.com/lacey-gatech/CantorSzemeredi
+   - Upstream files & commit: CantorSzemeredi/Dynamics/Spectral.lean and
+     CantorSzemeredi/Dynamics/SpectralExists.lean at commit
+     d443965bcfc693d1b5d8bc72696c82e934a7b5ca
+   - Copyright: Copyright (c) 2026 Alex Burgin, Anastasios Fragkos,
+     Michael T. Lacey, Dario Mena, Maria Carmen Reguera
+   - Upstream license: Apache License, Version 2.0 (licenses/Apache-2.0.txt)
+   - Modifications by Dave Goel (2026): Lean 4.37.1 / Mathlib v4.37.1
+     compatibility updates, `module` header, `CSZPort` namespace, and
+     focused Mathlib imports.
+
+Section 7 (lean/section7_poisson_suspensions/):
+3. lean/section7_poisson_suspensions/StatLean/ (14 files) and
+   lean/section7_poisson_suspensions/StatLean.lean
+   - Source: https://github.com/StatLean/Stat-Lean
+     commit 9d93ce137e52679fd3fd715460ab189514825ac2,
+     folder StatLean/TimeSeries/PointProcess
+   - License: Apache License, Version 2.0 (licenses/StatLean-Apache-2.0.txt)
+   - Used for: Poisson processes on sigma-finite spaces, their existence,
+     mapping, and independent marking.
+   - Changed files: all 14 files were changed for Lean 4.37.1 (module header,
+     public imports, repairs of proofs). StatLean.lean imports the two files
+     used directly.
+
+4. lean/section7_poisson_suspensions/TwoCommuting/ (10 files) and
+   lean/section7_poisson_suspensions/TwoCommuting.lean
+   - Source: https://github.com/roos-j/lean-twocommuting
+     commit 2c01a4079a79bf59dd7c32906d2544c63aef011e
+   - Copyright (c) 2026 Joris Roos
+   - License: Apache License, Version 2.0 (licenses/TwoCommuting-Apache-2.0.txt)
+   - Used for: the pointwise theorem for two commuting transformations.
+   - Changed files: Auto/Sec2ElementaryPreparation.lean,
+     Auto/Sec3MatrixInequalities.lean, Auto/Sec5OutputDependentIntervals.lean,
+     and Auto/Sec10IntegrableExtension.lean were changed for Lean 4.37.1
+     (repairs of proofs, one helper lemma added in
+     Auto/Sec3MatrixInequalities.lean, line ends). The other files are
+     unchanged. Every changed file states so on its first line.
+
+Lean 4.37.1, Mathlib 4.37.1, and their dependencies retain their respective licenses.

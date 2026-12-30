@@ -1,0 +1,8 @@
+paper_label	section	lean_name	file	status	inputs
+Theorem 1	Section 1 (thm:singular)	SpectralErgodicAverages.Statements.main_theorem_1_singular	SpectralErgodicAverages/Statements.lean	PROVED_GIVEN	UniversalPointwiseConvergence (k-1); DirectionalFactorInputs; GHWXZSpectralLemmaInput
+Theorem 2	Sections 1 & 5 (thm:main)	SpectralErgodicAverages.Statements.main_theorem_2_bessel_orth	SpectralErgodicAverages/Statements.lean	PROVED_GIVEN	UniversalPointwiseConvergence (k-1); DirectionalFactorInputs; GHWXZSpectralLemmaInput
+Proposition 3	Section 3 (prop:word-distance)	SpectralErgodicAverages.Statements.main_proposition_3_word_distance	SpectralErgodicAverages/Statements.lean	PROVED_UNCONDITIONAL	none (standard Lean axioms only)
+Lemma 4	Section 4 (lem:wordtransfer)	SpectralErgodicAverages.Statements.main_lemma_4_word_transfer	SpectralErgodicAverages/Statements.lean	PROVED_UNCONDITIONAL	none (for any SelectedJoining)
+Proposition 5	Section 4 (prop:wordtransfer)	SpectralErgodicAverages.Statements.main_proposition_5_word_transfer	SpectralErgodicAverages/Statements.lean	PROVED_UNCONDITIONAL	none (for any SelectedJoining)
+Lemma 6	Section 5 (lem:path)	SpectralErgodicAverages.Statements.main_lemma_6_path_coupling	SpectralErgodicAverages/Statements.lean	PROVED_UNCONDITIONAL	none (for any SelectedJoining with HasPairMarginals)
+Theorem 7	Section 6 (thm:entropy)	SpectralErgodicAverages.Statements.main_theorem_7_relative_entropy	SpectralErgodicAverages/Statements.lean	PROVED_GIVEN	UniversalPointwiseConvergence (k-1); DirectionalFactorInputs; RelativePinskerInputs
